@@ -49,6 +49,10 @@ cd server && npm install && node index.js
 cd ../client && npm install && npm run dev
 ```
 
-## Author
+---
 
-**Riham Awol**: [GitHub](https://github.com/Riham-Awol)
+## 👩‍💻 Author
+
+**Riham Awol**: Full-Stack Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Riham--Awol-181717?style=flat-square&logo=github)](https://github.com/Riham-Awol) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E11D48?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)
